@@ -12,22 +12,22 @@ const { experience } = Astro.props;
 <Section text="Work Experience" href="experience">
   {
     experience.map(({ company, position, startDate, endDate, summary }) => (
-      <div class="mb-10">
+      <article class="mb-12 last:mb-0">
         <h3 class="mb-1.5 font-display text-3xl font-bold text-white">
           {company}
         </h3>
-        <div class="flex flex-col items-start pb-5">
-          <h4 class="mb-0.5 font-display text-xl font-medium text-primary">
+        <div class="flex flex-col items-start gap-1 pb-5">
+          <h4 class="font-display text-xl font-medium text-primary">
             {position}
           </h4>
-          <span class="pb-[2px] text-sm text-white/70">
+          <span class="text-sm text-neutral tabular-nums">
             {startDate} — {endDate}
           </span>
         </div>
         {Array.isArray(summary) ? (
           <ul class="list-none">
             {summary.map((log) => (
-              <li class="relative mb-3 pl-8 text-base text-neutral before:absolute before:top-1 before:left-0 before:content-[url(/check.svg)]">
+              <li class="relative mb-3 pl-8 last:mb-0 text-base text-neutral before:absolute before:top-1 before:left-0 before:content-[url(/check.svg)]">
                 {log}
               </li>
             ))}
@@ -35,7 +35,7 @@ const { experience } = Astro.props;
         ) : (
           <p class="text-base text-neutral">{summary}</p>
         )}
-      </div>
+      </article>
     ))
   }
 </Section>

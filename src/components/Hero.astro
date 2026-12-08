@@ -5,7 +5,7 @@ type Props = HeroProps;
 const { name, specialty, summary, email } = Astro.props;
 ---
 
-<section class="py-24 md:py-32" id="#hero">
+<section class="pt-20 pb-16 md:pt-28 md:pb-20" id="hero">
   <h1
     class="mb-1.5 font-display text-7xl font-bold tracking-tightest text-white sm:text-8xl md:mb-0 md:text-9xl"
   >
@@ -16,12 +16,12 @@ const { name, specialty, summary, email } = Astro.props;
   >
     {specialty}
   </p>
-  <p class="mb-16 text-base font-normal text-neutral md:text-lg">
+  <p class="mb-10 max-w-[60ch] text-base font-normal text-neutral md:mb-12 md:text-lg">
     {summary}
   </p>
 
   <a
-    class="inline-block rounded-full bg-primary px-8 py-5 text-sm leading-5 font-medium text-white"
+    class="btn"
     href="#contact">Get in Touch</a
   >
 </section>

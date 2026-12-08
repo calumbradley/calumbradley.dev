@@ -74,8 +74,8 @@ export const SITE_CONTENT: SiteContent = {
     {
       company: "Barclays Bank",
       position: "Corporate Client Analyst",
-      startDate: "Aug 2020",
-      endDate: "Sep 2014",
+      startDate: "Sep 2014",
+      endDate: "Aug 2020",
       summary: [
         "Supported corporate clients with SFTP file-transfer integrations and XML payload processing for corporate payments, settlements and periodic reporting; built secure ingestion and validation pipelines.",
         "Defined file-specs and payment/reporting requirements with payments, treasury and ops teams, implemented reconciliation and monitoring, and produced clear documentation and runbooks for handover.",
