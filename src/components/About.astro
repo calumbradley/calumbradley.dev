@@ -10,15 +10,15 @@ const { description, image, name } = Astro.props;
 
 <Section text="About Me" href="about">
   <div class="flex flex-col items-center gap-12 md:flex-row md:gap-8">
-    <div class="w-auto text-base text-neutral md:pr-5">
+    <div class="w-auto max-w-[60ch] text-base text-neutral md:pr-5">
       {Array.isArray(description) ? (
-        description.map((para) => <p class="mb-4">{para}</p>)
+        description.map((para) => <p class="mb-4 last:mb-0">{para}</p>)
       ) : (
         <p>{description}</p>
       )}
     </div>
     <div
-      class="h-80 w-64 flex-shrink-0 rotate-[5deg] bg-white p-4 md:rotate-[7deg]"
+      class="h-80 w-64 flex-shrink-0 rotate-[4deg] rounded-sm bg-white p-4 shadow-2xl shadow-black/50 transition-transform duration-300 hover:rotate-[2deg] md:rotate-[6deg]"
     >
       <Image
         class="object-cover"

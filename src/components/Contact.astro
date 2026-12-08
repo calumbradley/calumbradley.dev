@@ -26,7 +26,7 @@ const TURNSTILE_SITE_KEY =
 
 <Section text={title} href="contact">
   <div class="flex flex-col gap-8">
-    <p class="w-full text-base text-neutral">
+    <p class="max-w-[60ch] text-base text-neutral">
       {description}
     </p>
 
@@ -45,38 +45,40 @@ const TURNSTILE_SITE_KEY =
       {/* Submission timestamp: set by JS on page load for timing checks */}
       <input type="hidden" id="form-ts" name="_t" value="" />
 
-      <div class="rounded-lg bg-transparent p-6 shadow-sm md:p-8">
-        <div class="space-y-4">
+      <div>
+        <div class="space-y-5">
           <div>
-            <label for="name" class="block text-sm font-medium text-neutral mb-1">Name</label>
+            <label for="name" class="mb-1.5 block text-sm font-medium text-white">Name</label>
             <input
               id="name"
               name="name"
               type="text"
+              autocomplete="name"
               required
-              class="w-full rounded-md border border-neutral/40 bg-transparent px-3 py-2 text-white text-sm md:text-base focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none"
+              class="field"
             />
           </div>
 
           <div>
-            <label for="email" class="block text-sm font-medium text-neutral mb-1">Email</label>
+            <label for="email" class="mb-1.5 block text-sm font-medium text-white">Email</label>
             <input
               id="email"
               name="email"
               type="email"
+              autocomplete="email"
               required
-              class="w-full rounded-md border border-neutral/40 bg-transparent px-3 py-2 text-white text-sm md:text-base focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none"
+              class="field"
             />
           </div>
 
           <div>
-            <label for="message" class="block text-sm font-medium text-neutral mb-1">Message</label>
+            <label for="message" class="mb-1.5 block text-sm font-medium text-white">Message</label>
             <textarea
               id="message"
               name="message"
               rows="5"
               required
-              class="w-full rounded-md border border-neutral/40 bg-transparent px-3 py-2 text-white text-sm md:text-base focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none resize-none"
+              class="field resize-y"
             ></textarea>
           </div>
 
@@ -90,10 +92,10 @@ const TURNSTILE_SITE_KEY =
             )
           }
 
-          <div class="flex items-center justify-between pt-2">
+          <div class="flex flex-wrap items-center gap-4 pt-2">
             <button
               type="submit"
-              class="inline-block rounded-full bg-primary px-8 py-5 text-sm leading-5 font-medium text-white"
+              class="btn"
             >
               Send Message
             </button>
@@ -105,7 +107,6 @@ const TURNSTILE_SITE_KEY =
     </form>
   </div>
 </Section>
->
 
 <script type="module">
   const form = document.getElementById("contact-form");
